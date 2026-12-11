@@ -36,18 +36,6 @@ Building native Rust apps, running a two-node Proxmox homelab, and making Roblox
 </p>
 
 <br>
-
-<p align="center"><b>F E A T U R E D</b></p>
-
-<p align="center">
-  <a href="https://github.com/veneito/sonora"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=veneito&repo=sonora&bg_color=000000&title_color=ffffff&text_color=bbbbbb&icon_color=ffffff&hide_border=true" /></a>
-  <a href="https://github.com/veneito/homelab"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=veneito&repo=homelab&bg_color=000000&title_color=ffffff&text_color=bbbbbb&icon_color=ffffff&hide_border=true" /></a>
-  <a href="https://github.com/veneito/EmuHub"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=veneito&repo=EmuHub&bg_color=000000&title_color=ffffff&text_color=bbbbbb&icon_color=ffffff&hide_border=true" /></a>
-  <a href="https://github.com/veneito/party-night"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=veneito&repo=party-night&bg_color=000000&title_color=ffffff&text_color=bbbbbb&icon_color=ffffff&hide_border=true" /></a>
-  <a href="https://github.com/veneito/pocket-mc-windows"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=veneito&repo=pocket-mc-windows&bg_color=000000&title_color=ffffff&text_color=bbbbbb&icon_color=ffffff&hide_border=true" /></a>
-  <a href="https://github.com/veneito/v2-vault"><img width="400" src="https://github-readme-stats.vercel.app/api/pin/?username=veneito&repo=v2-vault&bg_color=000000&title_color=ffffff&text_color=bbbbbb&icon_color=ffffff&hide_border=true" /></a>
-</p>
-
 <p align="center"><b>O N &nbsp; G I T L A B</b></p>
 
 <p align="center">
